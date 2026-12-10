@@ -1,0 +1,42 @@
+{
+  "name": "Stock — 통합 주식 분석",
+  "short_name": "Stock",
+  "description": "관심종목을 5개 분석 프레임워크(기술적·모멘텀·가치·리스크·뉴스)로 계산해 판단을 보여주는 주식 터미널.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#07080b",
+  "theme_color": "#07080b",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "관심종목 업데이트",
+      "short_name": "업데이트",
+      "url": "./?refresh=1"
+    }
+  ]
+}
