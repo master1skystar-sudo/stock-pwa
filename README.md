@@ -4,6 +4,9 @@
 보여주는 주식 터미널을, 브라우저에서 앱처럼 설치해 쓰는 **PWA(Progressive Web App)** 로 만든 패키지입니다.
 화면·색·계산 규칙은 피클 미니앱 `[Stock]` 과 동일하고, 여기에 앱 설치·오프라인 실행·단독 실행을 붙였습니다.
 
+> **배포 주소:** https://master1skystar-sudo.github.io/stock-pwa/
+> (저장소: https://github.com/master1skystar-sudo/stock-pwa — Pages 소스는 `gh-pages` 브랜치 `/ (root)`)
+
 ```
 stock-pwa/
 ├── index.html                 화면 (미니앱과 같은 디자인 + PWA 메타 태그)
@@ -42,9 +45,12 @@ stock-pwa/
 이 폴더를 그대로 웹 서버 루트에 두면 됩니다. GitHub Pages 라면:
 
 1. 저장소에 이 폴더의 파일을 **루트에** 올립니다.
-2. Settings → Pages → Source: `Deploy from a branch` → `main` / `/ (root)`.
+2. Settings → Pages → Source: `Deploy from a branch` → `main`(또는 `gh-pages`) / `/ (root)`.
 3. 잠시 뒤 `https://<계정>.github.io/<저장소>/` 접속 → 주소창의 **설치** 또는 브라우저 메뉴의
    **"홈 화면에 추가"**.
+
+> 이 저장소는 `gh-pages` 브랜치를 배포 소스로 켜 두었습니다(`main` 과 내용 동일). 새 파일을 올릴 때는
+> `main` 에 커밋한 뒤 `git push origin main:gh-pages` 로 배포 브랜치도 함께 밀어 주세요.
 
 > `index.html` 은 `./` 기준 상대 경로만 쓰므로 하위 폴더 배포도 그대로 동작합니다.
 > **HTTPS(또는 localhost)** 여야 서비스 워커·설치가 동작합니다.
@@ -86,43 +92,68 @@ python app.py --export snapshot.json     # 또는  --export public/  (폴더를 
 하는 방식이 가장 안정적입니다.
 
 <details open>
-<summary>이 패키지에 들어 있는 워크플로: <code>.github/workflows/update-snapshot.yml</code></summary>
+<summary>정기 갱신 워크플로: <code>.github/workflows/update-snapshot.yml</code></summary>
 
-저장소에 이미 포함되어 있어 따로 만들 필요가 없습니다.
+이 파일을 저장소에 추가하면 `snapshot.json` 이 자동으로 갱신됩니다.
+(만드는 방법: https://github.com/<계정>/<저장소>/new/main?filename=.github/workflows/update-snapshot.yml 를 열고 아래 YAML을 그대로 붙여넣기 → Commit)
 
 - **자동 실행**: `07:00 KST`(개장 전) 평일, `16:10 KST`(KRX 마감 후) 평일
 - **수동 실행**: 저장소 **Actions** 탭 → `refresh-snapshot` → **Run workflow**
-- 하는 일: `pip install -r requirements.txt` → `python app.py --export snapshot.json` → 값이 비어 있지 않은지 검사 → 바뀐 경우에만 `snapshot.json` 커밋·푸시
+- 하는 일: `pip install -r requirements.txt` → `python app.py --export snapshot.json` → 값이 비어 있지 않은지 검사 → 바뀐 경우에만 `main` 과 배포 브랜치 `gh-pages` 에 커밋·푸시
 - `stock_terminal.db` 는 `.gitignore` 로 제외되어 러너에서 매번 새로 만들어집니다(관심종목은 `app.py` 의 `DEFAULT_WATCHLIST`).
 
 > GitHub 는 저장소에 60일간 커밋 활동이 없으면 예약 워크플로를 자동으로 끕니다.
 > 그때는 Actions 탭에서 `refresh-snapshot` 을 다시 활성화(Enable)하면 됩니다.
 
-<details>
-<summary>참고: 같은 일을 하는 최소 예시 YAML</summary>
-
 ```yaml
 name: refresh-snapshot
+
 on:
-  schedule: [{ cron: "0 22 * * 0-4" }]   # UTC 22:00 = KST 07:00 (월~금)
+  schedule:
+    - cron: "0 22 * * 0-4"   # 07:00 KST (월~금)
+    - cron: "10 7 * * 1-5"   # 16:10 KST (월~금)
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-snapshot
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    permissions: { contents: write }
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: python app.py --export snapshot.json
-      - run: |
-          git config user.name "stock-bot"
-          git config user.email "stock-bot@users.noreply.github.com"
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Export snapshot.json
+        run: python app.py --export snapshot.json
+      - name: Validate snapshot.json
+        run: |
+          python -c "import json,sys; d=json.load(open('snapshot.json',encoding='utf-8')); items=d.get('items') or []; idx=d.get('indices') or []; print('updatedAt', d.get('updatedAt'), '| items', len(items), '| indices', len(idx)); sys.exit(0 if items and idx else 'snapshot is empty')"
+      - name: Commit to main and to the gh-pages deploy branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add snapshot.json
-          git commit -m "chore: refresh snapshot" || exit 0
-          git push
+          if git diff --cached --quiet; then
+            echo "snapshot 변화 없음 — 커밋 건너뜀"
+            exit 0
+          fi
+          git commit -m "chore: refresh snapshot ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push origin HEAD:main
+          git push origin HEAD:gh-pages
 ```
+
 </details>
 
 ---
