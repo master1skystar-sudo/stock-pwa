@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:27:22+09:00",
+ "updatedAt": "2026-12-15T19:59:46+09:00",
  "indices": [
   {
    "symbol": "^KS11",
@@ -8,30 +8,28 @@
    "ticker": "KOSPI",
    "market": "INDEX",
    "currency": "KRW",
-   "price": 5131.24,
-   "change": 66.9,
-   "changePct": 1.32,
-   "open": 5139.76,
-   "high": 5192.66,
-   "low": 5064.08,
-   "volume": 213600,
+   "price": 5010.04,
+   "change": -121.2,
+   "changePct": -2.36,
+   "open": 5105.12,
+   "high": 5105.4,
+   "low": 4899.99,
+   "volume": 220865,
    "high52": 9385.59,
    "low52": 3975.5,
-   "ma5": 5227.188,
-   "ma20": 5102.852,
-   "ma60": 5733.636,
-   "rsi14": 46.3,
-   "volatility": 57.6,
-   "volRatio": 0.96,
-   "avgVol20": 223580.0,
-   "drawdown": -45.33,
-   "ret30": -4.54,
-   "ret90": -23.24,
+   "ma5": 5113.346,
+   "ma20": 5102.06,
+   "ma60": 5676.748,
+   "rsi14": 43.6,
+   "volatility": 56.1,
+   "volRatio": 1.0,
+   "avgVol20": 220085.0,
+   "drawdown": -46.62,
+   "ret30": -1.77,
+   "ret90": -25.42,
    "high30": 5682.55,
    "low30": 4586.8,
    "spark": [
-    5859.08,
-    5648.79,
     5683.8,
     5383.8,
     5059.69,
@@ -60,11 +58,11 @@
     5260.88,
     5351.09,
     5064.32,
-    5131.24
+    5131.24,
+    5010.04,
+    5010.04
    ],
    "spark60": [
-    6627.26,
-    6717.97,
     6715.41,
     6894.23,
     7007.72,
@@ -123,10 +121,12 @@
     5260.88,
     5351.09,
     5064.32,
-    5131.24
+    5131.24,
+    5010.04,
+    5010.04
    ],
-   "asOf": "2026-12-11",
-   "updatedAt": "2026-12-15T08:27:17+09:00"
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:41+09:00"
   },
   {
    "symbol": "^KQ11",
@@ -135,30 +135,28 @@
    "ticker": "KOSDAQ",
    "market": "INDEX",
    "currency": "KRW",
-   "price": 734.17,
-   "change": 26.291,
-   "changePct": 3.71,
-   "open": 709.22,
-   "high": 721.08,
-   "low": 702.59,
-   "volume": 530200,
+   "price": 740.52,
+   "change": 6.351,
+   "changePct": 0.86,
+   "open": 735.38,
+   "high": 740.66,
+   "low": 715.98,
+   "volume": 472344,
    "high52": 1229.42,
    "low52": 618.74,
-   "ma5": 725.998,
-   "ma20": 698.264,
-   "ma60": 753.852,
-   "rsi14": 53.7,
-   "volatility": 57.1,
-   "volRatio": 1.0,
-   "avgVol20": 529200.0,
-   "drawdown": -40.28,
-   "ret30": 4.12,
-   "ret90": -9.0,
+   "ma5": 731.374,
+   "ma20": 706.673,
+   "ma60": 751.233,
+   "rsi14": 54.8,
+   "volatility": 53.2,
+   "volRatio": 0.87,
+   "avgVol20": 540915.0,
+   "drawdown": -39.77,
+   "ret30": 11.25,
+   "ret90": -9.25,
    "high30": 759.68,
    "low30": 618.74,
    "spark": [
-    734.36,
-    704.39,
     714.95,
     678.41,
     644.27,
@@ -187,11 +185,11 @@
     724.63,
     733.78,
     707.88,
-    734.17
+    734.17,
+    740.52,
+    740.52
    ],
    "spark60": [
-    812.41,
-    815.98,
     822.18,
     827.12,
     836.27,
@@ -250,10 +248,12 @@
     724.63,
     733.78,
     707.88,
-    734.17
+    734.17,
+    740.52,
+    740.52
    ],
-   "asOf": "2026-12-11",
-   "updatedAt": "2026-12-15T08:27:17+09:00"
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:41+09:00"
   },
   {
    "symbol": "^GSPC",
@@ -268,7 +268,7 @@
    "open": 7081.46,
    "high": 7126.6,
    "low": 6983.69,
-   "volume": 3395065000,
+   "volume": 5560250000,
    "high52": 7844.52,
    "low52": 6316.91,
    "ma5": 7067.994,
@@ -276,7 +276,7 @@
    "ma60": 7517.395,
    "rsi14": 34.0,
    "volatility": 26.7,
-   "volRatio": 0.63,
+   "volRatio": 1.04,
    "avgVol20": 5357598500.0,
    "drawdown": -10.96,
    "ret30": -5.82,
@@ -380,7 +380,7 @@
     6984.58
    ],
    "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:17+09:00"
+   "updatedAt": "2026-12-15T19:59:41+09:00"
   },
   {
    "symbol": "^IXIC",
@@ -392,10 +392,10 @@
    "price": 23308.75,
    "change": -279.282,
    "changePct": -1.18,
-   "open": 23623.197,
-   "high": 23914.219,
-   "low": 23305.498,
-   "volume": 7579645000,
+   "open": 23623.199,
+   "high": 23914.221,
+   "low": 23305.5,
+   "volume": 8671120000,
    "high52": 27722.75,
    "low52": 20690.25,
    "ma5": 23664.108,
@@ -403,7 +403,7 @@
    "ma60": 25586.63,
    "rsi14": 39.0,
    "volatility": 36.7,
-   "volRatio": 0.78,
+   "volRatio": 0.9,
    "avgVol20": 9659704500.0,
    "drawdown": -15.92,
    "ret30": -4.9,
@@ -507,7 +507,7 @@
     23308.75
    ],
    "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:17+09:00"
+   "updatedAt": "2026-12-15T19:59:41+09:00"
   },
   {
    "symbol": "KRW=X",
@@ -516,30 +516,28 @@
    "ticker": "USD/KRW",
    "market": "INDEX",
    "currency": "KRW",
-   "price": 1324.0,
-   "change": -0.97,
-   "changePct": -0.07,
+   "price": 1339.21,
+   "change": 15.049,
+   "changePct": 1.14,
    "open": 1324.13,
-   "high": 1324.6,
-   "low": 1323.49,
+   "high": 1344.98,
+   "low": 1322.88,
    "volume": null,
    "high52": 1587.7,
    "low52": 1308.56,
-   "ma5": 1319.196,
-   "ma20": 1329.257,
-   "ma60": 1337.946,
-   "rsi14": 45.4,
-   "volatility": 6.2,
+   "ma5": 1328.95,
+   "ma20": 1329.71,
+   "ma60": 1337.174,
+   "rsi14": 56.2,
+   "volatility": 7.5,
    "volRatio": null,
    "avgVol20": null,
-   "drawdown": -16.61,
-   "ret30": -0.69,
-   "ret90": -3.82,
+   "drawdown": -15.65,
+   "ret30": 0.45,
+   "ret90": -2.72,
    "high30": 1351.31,
    "low30": 1308.56,
    "spark": [
-    1325.52,
-    1344.81,
     1342.9,
     1340.07,
     1356.34,
@@ -568,11 +566,11 @@
     1317.26,
     1317.1,
     1325.91,
-    1324.0
+    1323.32,
+    1339.21,
+    1339.21
    ],
    "spark60": [
-    1384.86,
-    1373.68,
     1350.36,
     1362.5,
     1367.36,
@@ -631,10 +629,12 @@
     1317.26,
     1317.1,
     1325.91,
-    1324.0
+    1323.32,
+    1339.21,
+    1339.21
    ],
-   "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:17+09:00"
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:42+09:00"
   }
  ],
  "items": [
@@ -645,29 +645,28 @@
    "ticker": "005930",
    "market": "KRX",
    "currency": "KRW",
-   "price": 175500.0,
-   "change": -399.291,
-   "changePct": -0.23,
+   "price": 171700.0,
+   "change": -3799.566,
+   "changePct": -2.17,
    "open": 175500.0,
-   "high": 175500.0,
-   "low": 172000.0,
-   "volume": 711825.0,
+   "high": 176400.0,
+   "low": 169400.0,
+   "volume": 28245497.0,
    "high52": 380000.0,
    "low52": 102700.0,
-   "ma5": 181540.0,
-   "ma20": 185820.0,
-   "ma60": 218403.333,
-   "rsi14": 39.5,
-   "volatility": 69.0,
-   "volRatio": 0.88,
-   "avgVol20": 17445761.0,
-   "drawdown": -53.82,
-   "ret30": -10.82,
-   "ret90": -29.38,
+   "ma5": 178480.0,
+   "ma20": 184890.0,
+   "ma60": 217040.0,
+   "rsi14": 37.7,
+   "volatility": 67.9,
+   "volRatio": 1.34,
+   "avgVol20": 17405307.0,
+   "drawdown": -54.82,
+   "ret30": -12.75,
+   "ret90": -32.27,
    "high30": 210500.0,
    "low30": 169000.0,
    "spark": [
-    229000.0,
     219500.0,
     218000.0,
     201500.0,
@@ -697,10 +696,10 @@
     182400.0,
     186900.0,
     175900.0,
-    175500.0
+    175500.0,
+    171700.0
    ],
    "spark60": [
-    248500.0,
     253500.0,
     252500.0,
     261000.0,
@@ -760,26 +759,27 @@
     182400.0,
     186900.0,
     175900.0,
-    175500.0
+    175500.0,
+    171700.0
    ],
-   "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:20+09:00",
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:45+09:00",
    "verdict": {
-    "label": "매도",
-    "code": "sell",
-    "score": 32.0,
-    "confidence": 60,
+    "label": "주의",
+    "code": "caution",
+    "score": 34.7,
+    "confidence": 58,
     "risk": "높음",
-    "summary": "30일 -10.8% · 20일선 아래 · RSI 39 — 추세 훼손, 리스크 관리가 우선",
+    "summary": "30일 -12.8% · 20일선 아래 · RSI 38 — 약세 신호가 우세, 추격 매수는 신중",
     "bulls": [
-     "RSI 39 — 과열 없는 흐름",
-     "PER 5.5배 — 이익 대비 낮은 평가"
+     "RSI 38 — 과열 없는 흐름",
+     "PER 5.4배 — 이익 대비 낮은 평가"
     ],
     "bears": [
-     "최근 30일 -10.8%",
-     "가격이 20일선 아래 (-5.6%)",
+     "최근 30일 -12.8%",
+     "가격이 20일선 아래 (-7.1%)",
      "5·20·60일선 역배열",
-     "변동성 69% — 가격 흔들림 큼"
+     "변동성 68% — 가격 흔들림 큼"
     ]
    },
    "agents": [
@@ -788,7 +788,7 @@
      "name": "가치 투자자",
      "role": "ai-hedge-fund · Buffett/Graham",
      "score": 89,
-     "note": "PER 5.5배 · PBR 1.89배 · 배당 3.37% — 저평가 구간",
+     "note": "PER 5.4배 · PBR 1.85배 · 배당 3.37% — 저평가 구간",
      "signal": "매수"
     },
     {
@@ -796,7 +796,7 @@
      "name": "성장·모멘텀",
      "role": "ai-hedge-fund · Lynch/Druckenmiller",
      "score": 10,
-     "note": "30일 -10.8% · 90일 -29.4% · 60일선 아래 — 약함",
+     "note": "30일 -12.8% · 90일 -32.3% · 60일선 아래 — 약함",
      "signal": "매도"
     },
     {
@@ -804,7 +804,7 @@
      "name": "기술적 추세",
      "role": "daily_stock_analysis · MA/RSI",
      "score": 20,
-     "note": "역배열 · RSI 39 — 추세 열위",
+     "note": "역배열 · RSI 38 — 추세 열위",
      "signal": "매도"
     },
     {
@@ -812,74 +812,74 @@
      "name": "리스크 관리",
      "role": "ai-hedge-fund · Risk Manager",
      "score": 14,
-     "note": "변동성 69% · 고점 대비 -53.8% — 변동 큼",
+     "note": "변동성 68% · 고점 대비 -54.8% — 변동 큼",
      "signal": "매도"
     },
     {
      "key": "news",
      "name": "뉴스 심리",
      "role": "last30days · 최근 30일 헤드라인",
-     "score": 23,
-     "note": "최근 6건 중 호재 0 · 악재 3 — 경계",
-     "signal": "매도"
+     "score": 50,
+     "note": "최근 6건 중 호재 0 · 악재 0 — 중립",
+     "signal": "중립"
     }
    ],
    "fundamentals": {
     "source": "네이버 금융",
     "currency": "KRW",
     "name": "삼성전자",
-    "per": 5.52,
-    "pbr": 1.89,
+    "per": 5.41,
+    "pbr": 1.85,
     "eps": 31809.0,
     "divYield": 3.37,
     "high52": 380000.0,
     "low52": 102700.0,
-    "marketCap": 1026021900000000.0,
-    "marketCapText": "1,026조 219억",
+    "marketCap": 1005559900000000.0,
+    "marketCapText": "1,005조 5,599억",
     "foreignRate": "45.74%",
     "open": 175500.0,
-    "high": 175500.0,
-    "low": 172000.0,
-    "volume": 711825.0,
-    "valueText": "1,235억",
-    "marketStatus": "PREOPEN"
+    "high": 176400.0,
+    "low": 169400.0,
+    "volume": 28245497.0,
+    "valueText": "4조 8,602억",
+    "marketStatus": "OPEN"
    },
    "news": [
     {
-     "title": "SK하이닉스 자사주 매입 오늘 종료…“수급 공백 일시적”",
-     "publisher": "이데일리",
-     "time": "2026-12-15T08:26:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006425399"
+     "title": "삼성·LG·SK·메가존 ‘클로드’ 공식 판매… 앤트로픽, 국내 기업용...",
+     "publisher": "국민일보",
+     "time": "2026-12-15T19:54:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/005/0001891461"
     },
     {
-     "title": "삼성전자, AI TV 스포츠 모드 8종목으로 확대…야구·골프도 지원",
-     "publisher": "이데일리",
-     "time": "2026-12-15T08:21:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006425394"
+     "title": "배태원 인텔코리아 사장 &quot;내년 AI 춘추전국시대…韓 기업과 협력 확대...",
+     "publisher": "아이뉴스24",
+     "time": "2026-12-15T19:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/031/0001084331"
     },
     {
-     "title": "프리마켓서 삼전·SK하닉 1%대 하락…美 반도체 급락에 오라클도 ‘역...",
+     "title": "[기획] 동남아에 칩 팔지 말라는 美, 희토류 100배 비싸게 받는 中",
      "publisher": "디지털타임스",
-     "time": "2026-12-15T08:19:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/029/0003064500"
+     "time": "2026-12-15T19:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/029/0003064696"
     },
     {
-     "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
-     "publisher": "뉴시스",
-     "time": "2026-12-15T08:18:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014383162"
+     "title": "외국인 10조 팔고 하이닉스 매입도 끝…코스피, 누가 받치나",
+     "publisher": "한국경제",
+     "time": "2026-12-15T19:22:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005366134"
     },
     {
-     "title": "李, 투자 위험 경고 없이 &quot;한국 주식, 제일 싸다&quot;…외국인은 외면",
-     "publisher": "TV조선",
-     "time": "2026-12-15T08:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/448/0000657416"
+     "title": "이찬희 삼성 준감위원장, 박학규 사장과 첫 간담회… &quot;노사·준법경영...",
+     "publisher": "디지털타임스",
+     "time": "2026-12-15T19:19:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/029/0003064692"
     },
     {
-     "title": "야구 타격음부터 축구 오프사이드 라인까지 또렷하게…삼성 2027년형 ...",
-     "publisher": "아시아경제",
-     "time": "2026-12-15T08:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/277/0005856292"
+     "title": "'라이펫' 운영사 십일리터… 반려동물 질환 분석 AI로 과기정통부 장...",
+     "publisher": "머니투데이",
+     "time": "2026-12-15T19:00:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/008/0005455792"
     }
    ],
    "range": {
@@ -913,29 +913,28 @@
    "ticker": "000660",
    "market": "KRX",
    "currency": "KRW",
-   "price": 1191000.0,
-   "change": 26002.739,
-   "changePct": 2.23,
+   "price": 1155000.0,
+   "change": -36004.053,
+   "changePct": -3.02,
    "open": 1191000.0,
-   "high": 1191000.0,
-   "low": 1167000.0,
-   "volume": 78873.0,
+   "high": 1192000.0,
+   "low": 1115000.0,
+   "volume": 4579950.0,
    "high52": 3002000.0,
    "low52": 525000.0,
-   "ma5": 1224600.0,
-   "ma20": 1185450.0,
-   "ma60": 1383650.0,
-   "rsi14": 46.7,
-   "volatility": 87.2,
-   "volRatio": 0.68,
-   "avgVol20": 3782259.0,
-   "drawdown": -60.33,
-   "ret30": 6.34,
-   "ret90": -29.53,
+   "ma5": 1201600.0,
+   "ma20": 1188300.0,
+   "ma60": 1373583.333,
+   "rsi14": 44.5,
+   "volatility": 83.3,
+   "volRatio": 0.96,
+   "avgVol20": 3701131.0,
+   "drawdown": -61.53,
+   "ret30": 3.12,
+   "ret90": -34.34,
    "high30": 1431000.0,
    "low30": 1022000.0,
    "spark": [
-    1472000.0,
     1398000.0,
     1396000.0,
     1264000.0,
@@ -965,10 +964,10 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1191000.0
+    1191000.0,
+    1155000.0
    ],
    "spark60": [
-    1690000.0,
     1759000.0,
     1745000.0,
     1857000.0,
@@ -1028,26 +1027,27 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1191000.0
+    1191000.0,
+    1155000.0
    ],
-   "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:20+09:00",
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:45+09:00",
    "verdict": {
-    "label": "관망",
-    "code": "hold",
-    "score": 48.0,
-    "confidence": 47,
+    "label": "주의",
+    "code": "caution",
+    "score": 41.2,
+    "confidence": 52,
     "risk": "높음",
-    "summary": "30일 +6.3% · 20일선 위 · RSI 47 — 방향이 아직 한쪽으로 기울지 않음",
+    "summary": "30일 +3.1% · 20일선 아래 · RSI 44 — 약세 신호가 우세, 추격 매수는 신중",
     "bulls": [
-     "최근 30일 +6.3%",
-     "가격이 20일선 위 (+0.5%)",
-     "RSI 47 — 과열 없는 흐름",
-     "PER 4.5배 — 이익 대비 낮은 평가"
+     "최근 30일 +3.1%",
+     "RSI 44 — 과열 없는 흐름",
+     "PER 4.4배 — 이익 대비 낮은 평가"
     ],
     "bears": [
-     "변동성 87% — 가격 흔들림 큼",
-     "52주 고점 대비 -60.3%"
+     "가격이 20일선 아래 (-2.8%)",
+     "변동성 83% — 가격 흔들림 큼",
+     "52주 고점 대비 -61.5%"
     ]
    },
    "agents": [
@@ -1056,109 +1056,109 @@
      "name": "가치 투자자",
      "role": "ai-hedge-fund · Buffett/Graham",
      "score": 76,
-     "note": "PER 4.5배 · PBR 2.75배 · 배당 1.90% — 저평가 구간",
+     "note": "PER 4.4배 · PBR 2.65배 · 배당 1.90% — 저평가 구간",
      "signal": "매수"
     },
     {
      "key": "momentum",
      "name": "성장·모멘텀",
      "role": "ai-hedge-fund · Lynch/Druckenmiller",
-     "score": 44,
-     "note": "30일 +6.3% · 90일 -29.5% · 60일선 아래 — 약함",
-     "signal": "중립"
+     "score": 37,
+     "note": "30일 +3.1% · 90일 -34.3% · 60일선 아래 — 약함",
+     "signal": "매도"
     },
     {
      "key": "trend",
      "name": "기술적 추세",
      "role": "daily_stock_analysis · MA/RSI",
-     "score": 57,
-     "note": "혼조 · RSI 47 — 추세 중립",
-     "signal": "중립"
+     "score": 32,
+     "note": "혼조 · RSI 44 — 추세 열위",
+     "signal": "매도"
     },
     {
      "key": "risk",
      "name": "리스크 관리",
      "role": "ai-hedge-fund · Risk Manager",
      "score": 14,
-     "note": "변동성 87% · 고점 대비 -60.3% — 변동 큼",
+     "note": "변동성 83% · 고점 대비 -61.5% — 변동 큼",
      "signal": "매도"
     },
     {
      "key": "news",
      "name": "뉴스 심리",
      "role": "last30days · 최근 30일 헤드라인",
-     "score": 23,
-     "note": "최근 6건 중 호재 0 · 악재 3 — 경계",
-     "signal": "매도"
+     "score": 41,
+     "note": "최근 6건 중 호재 0 · 악재 1 — 경계",
+     "signal": "중립"
     }
    ],
    "fundamentals": {
     "source": "네이버 금융",
     "currency": "KRW",
     "name": "SK하이닉스",
-    "per": 4.55,
-    "pbr": 2.75,
+    "per": 4.39,
+    "pbr": 2.65,
     "eps": 261625.0,
     "divYield": 1.9,
     "high52": 3002000.0,
     "low52": 525000.0,
-    "marketCap": 841797700000000.0,
-    "marketCapText": "841조 7,977억",
+    "marketCap": 812112200000000.0,
+    "marketCapText": "812조 1,122억",
     "foreignRate": "49.19%",
     "open": 1191000.0,
-    "high": 1191000.0,
-    "low": 1167000.0,
-    "volume": 78873.0,
-    "valueText": "926억",
-    "marketStatus": "PREOPEN"
+    "high": 1192000.0,
+    "low": 1115000.0,
+    "volume": 4579950.0,
+    "valueText": "5조 2,425억",
+    "marketStatus": "OPEN"
    },
    "news": [
     {
-     "title": "SK하이닉스 자사주 매입 오늘 종료…“수급 공백 일시적”",
-     "publisher": "이데일리",
-     "time": "2026-12-15T08:26:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006425399"
+     "title": "배태원 인텔코리아 사장 &quot;내년 AI 춘추전국시대…韓 기업과 협력 확대...",
+     "publisher": "아이뉴스24",
+     "time": "2026-12-15T19:45:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/031/0001084331"
     },
     {
-     "title": "프리마켓서 삼전·SK하닉 1%대 하락…美 반도체 급락에 오라클도 ‘역...",
+     "title": "[기획] 동남아에 칩 팔지 말라는 美, 희토류 100배 비싸게 받는 中",
      "publisher": "디지털타임스",
-     "time": "2026-12-15T08:19:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/029/0003064500"
+     "time": "2026-12-15T19:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/029/0003064696"
     },
     {
-     "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
-     "publisher": "뉴시스",
-     "time": "2026-12-15T08:18:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/003/0014383162"
+     "title": "외국인 10조 팔고 하이닉스 매입도 끝…코스피, 누가 받치나",
+     "publisher": "한국경제",
+     "time": "2026-12-15T19:22:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/015/0005366134"
     },
     {
-     "title": "SK하이닉스, 日에 반도체공장 짓나…닛케이 “후공정 시설 추진” 보...",
-     "publisher": "국민일보",
-     "time": "2026-12-15T08:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/005/0001891290"
+     "title": "규모 커지는 호남권 반도체 산단…팹 늘어나나?",
+     "publisher": "KBS",
+     "time": "2026-12-15T18:58:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/056/0012313703"
     },
     {
-     "title": "李, 투자 위험 경고 없이 &quot;한국 주식, 제일 싸다&quot;…외국인은 외면",
-     "publisher": "TV조선",
-     "time": "2026-12-15T08:15:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/448/0000657416"
-    },
-    {
-     "title": "&quot;금리차 역전되면 오히려 기회&quot;…'코스피 6월 고점' 짚었던 전문가가...",
+     "title": "용량·가격 경쟁 넘는다…SK하이닉스, '통합 AI 메모리 플랫폼' 시대 ...",
      "publisher": "파이낸셜뉴스",
-     "time": "2026-12-15T08:14:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005619182"
+     "time": "2026-12-15T18:53:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/014/0005619730"
+    },
+    {
+     "title": "코스피, 2.36% 하락…5천선 턱걸이 마감",
+     "publisher": "연합뉴스TV",
+     "time": "2026-12-15T18:52:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/422/0000936575"
     }
    ],
    "range": {
-    "support": 1185450.0,
+    "support": 1022000.0,
     "resistance": 1431000.0,
     "stop": 1001560.0
    },
    "checklist": [
     {
      "label": "가격이 20일선 위",
-     "ok": true
+     "ok": false
     },
     {
      "label": "RSI 70 이하 (과열 아님)",
@@ -1166,7 +1166,7 @@
     },
     {
      "label": "거래량 20일 평균 0.8배 이상",
-     "ok": false
+     "ok": true
     },
     {
      "label": "변동성 45% 이하",
@@ -1181,29 +1181,28 @@
    "ticker": "035420",
    "market": "KRX",
    "currency": "KRW",
-   "price": 159600.0,
-   "change": 599.432,
-   "changePct": 0.38,
+   "price": 155900.0,
+   "change": -3699.517,
+   "changePct": -2.32,
    "open": 158000.0,
-   "high": 159600.0,
-   "low": 156800.0,
-   "volume": 11722.0,
+   "high": 161000.0,
+   "low": 151600.0,
+   "volume": 1315349.0,
    "high52": 308500.0,
    "low52": 144900.0,
-   "ma5": 161940.0,
-   "ma20": 162835.0,
-   "ma60": 177158.333,
-   "rsi14": 40.8,
-   "volatility": 39.7,
-   "volRatio": 0.83,
-   "avgVol20": 672713.0,
-   "drawdown": -48.27,
-   "ret30": -7.69,
-   "ret90": -22.52,
+   "ma5": 160540.0,
+   "ma20": 162130.0,
+   "ma60": 176398.333,
+   "rsi14": 37.4,
+   "volatility": 40.2,
+   "volRatio": 1.67,
+   "avgVol20": 661153.0,
+   "drawdown": -49.47,
+   "ret30": -9.83,
+   "ret90": -22.63,
    "high30": 178300.0,
    "low30": 144900.0,
    "spark": [
-    175400.0,
     169000.0,
     170800.0,
     184900.0,
@@ -1233,10 +1232,10 @@
     163700.0,
     164500.0,
     159000.0,
-    159600.0
+    159600.0,
+    155900.0
    ],
    "spark60": [
-    206000.0,
     201500.0,
     199000.0,
     197700.0,
@@ -1296,26 +1295,27 @@
     163700.0,
     164500.0,
     159000.0,
-    159600.0
+    159600.0,
+    155900.0
    ],
-   "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:20+09:00",
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:46+09:00",
    "verdict": {
     "label": "주의",
     "code": "caution",
-    "score": 35.2,
-    "confidence": 58,
+    "score": 35.7,
+    "confidence": 57,
     "risk": "높음",
-    "summary": "30일 -7.7% · 20일선 아래 · RSI 41 — 약세 신호가 우세, 추격 매수는 신중",
+    "summary": "30일 -9.8% · 20일선 아래 · RSI 37 — 약세 신호가 우세, 추격 매수는 신중",
     "bulls": [
-     "RSI 41 — 과열 없는 흐름",
-     "PBR 0.87배 — 자산가치 이하"
+     "RSI 37 — 과열 없는 흐름",
+     "PBR 0.85배 — 자산가치 이하"
     ],
     "bears": [
-     "최근 30일 -7.7%",
-     "가격이 20일선 아래 (-2.0%)",
+     "최근 30일 -9.8%",
+     "가격이 20일선 아래 (-3.8%)",
      "5·20·60일선 역배열",
-     "52주 고점 대비 -48.3%"
+     "52주 고점 대비 -49.5%"
     ]
    },
    "agents": [
@@ -1324,15 +1324,15 @@
      "name": "가치 투자자",
      "role": "ai-hedge-fund · Buffett/Graham",
      "score": 72,
-     "note": "PER 14.7배 · PBR 0.87배 · 배당 1.65% — 저평가 구간",
+     "note": "PER 14.3배 · PBR 0.85배 · 배당 1.65% — 저평가 구간",
      "signal": "매수"
     },
     {
      "key": "momentum",
      "name": "성장·모멘텀",
      "role": "ai-hedge-fund · Lynch/Druckenmiller",
-     "score": 16,
-     "note": "30일 -7.7% · 90일 -22.5% · 60일선 아래 — 약함",
+     "score": 11,
+     "note": "30일 -9.8% · 90일 -22.6% · 60일선 아래 — 약함",
      "signal": "매도"
     },
     {
@@ -1340,7 +1340,7 @@
      "name": "기술적 추세",
      "role": "daily_stock_analysis · MA/RSI",
      "score": 20,
-     "note": "역배열 · RSI 41 — 추세 열위",
+     "note": "역배열 · RSI 37 — 추세 열위",
      "signal": "매도"
     },
     {
@@ -1348,74 +1348,74 @@
      "name": "리스크 관리",
      "role": "ai-hedge-fund · Risk Manager",
      "score": 44,
-     "note": "변동성 40% · 고점 대비 -48.3% — 변동 큼",
+     "note": "변동성 40% · 고점 대비 -49.5% — 변동 큼",
      "signal": "중립"
     },
     {
      "key": "news",
      "name": "뉴스 심리",
      "role": "last30days · 최근 30일 헤드라인",
-     "score": 32,
-     "note": "최근 6건 중 호재 0 · 악재 2 — 경계",
-     "signal": "매도"
+     "score": 50,
+     "note": "최근 6건 중 호재 0 · 악재 0 — 중립",
+     "signal": "중립"
     }
    ],
    "fundamentals": {
     "source": "네이버 금융",
     "currency": "KRW",
     "name": "NAVER",
-    "per": 14.68,
-    "pbr": 0.87,
+    "per": 14.32,
+    "pbr": 0.85,
     "eps": 10869.0,
     "divYield": 1.65,
     "high52": 308500.0,
     "low52": 144900.0,
-    "marketCap": 25326500000000.0,
-    "marketCapText": "25조 3,265억",
+    "marketCap": 24691800000000.0,
+    "marketCapText": "24조 6,918억",
     "foreignRate": "34.92%",
     "open": 158000.0,
-    "high": 159600.0,
-    "low": 156800.0,
-    "volume": 11722.0,
-    "valueText": "18.6억",
-    "marketStatus": "PREOPEN"
+    "high": 161000.0,
+    "low": 151600.0,
+    "volume": 1315349.0,
+    "valueText": "2,038억",
+    "marketStatus": "OPEN"
    },
    "news": [
     {
-     "title": "메가존클라우드, 앤트로픽 ‘클로드’ 기반 AI사업 본격화",
-     "publisher": "한국경제TV",
-     "time": "2026-12-15T08:23:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/215/0001276215"
+     "title": "요즘 난리 난 ‘피클 AI’…정부까지 뛰어든 ‘AI 비서’ 전쟁, 뭘 써...",
+     "publisher": "SBS Biz",
+     "time": "2026-12-15T19:48:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/374/0000549555"
     },
     {
-     "title": "매도인이 내민 모텔 매출 장부, 어디까지 믿어야 할까",
-     "publisher": "한국경제",
-     "time": "2026-12-15T07:52:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/015/0005365719"
+     "title": "네이버 AI 에이전트 '버드' 내일 출격…피클·메타·오픈AI와 정면대결",
+     "publisher": "전자신문",
+     "time": "2026-12-15T19:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/030/0003497344"
     },
     {
-     "title": "비서 앱 '모두의 AI' 출시…기차표·식당 예약까지",
-     "publisher": "SBS",
-     "time": "2026-12-15T07:35:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/055/0001410565"
+     "title": "“모두의 AI야, 광화문 식당 예약해줘” 해보니…예약 화면 오류 떠",
+     "publisher": "동아일보",
+     "time": "2026-12-15T18:34:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/020/0003770011"
     },
     {
-     "title": "“AI에 어디까지 맡길까”…권한도 책임도 기준은 아직",
-     "publisher": "KBS",
-     "time": "2026-12-15T06:49:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/056/0012313214"
+     "title": "AI가 예약·결제하는 시대…“AI 기본법, 위험도 따라 차등 집행해야...",
+     "publisher": "뉴스1",
+     "time": "2026-12-15T18:19:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/421/0009346873"
     },
     {
-     "title": "'모두의 AI' 출범…뮤즈·피클의 '벽' 넘어설 수 있을까",
-     "publisher": "이데일리",
-     "time": "2026-12-15T06:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/018/0006425343"
-    },
-    {
-     "title": "업비트 글로벌 점유율 21%→4%…규제에 갇힌 韓 코인산업",
+     "title": "[만화경] GPU 파이낸싱 시대",
      "publisher": "서울경제",
-     "time": "2026-12-15T06:01:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/011/0004692785"
+     "time": "2026-12-15T18:01:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/011/0004693148"
+    },
+    {
+     "title": "AI와 통화하고 10초 만에 등본 발급…‘모두의 AI’ 써보니 [팩플]",
+     "publisher": "중앙일보",
+     "time": "2026-12-15T17:57:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/025/0003572732"
     }
    ],
    "range": {
@@ -1449,29 +1449,28 @@
    "ticker": "035720",
    "market": "KRX",
    "currency": "KRW",
-   "price": 31850.0,
-   "change": 1499.902,
-   "changePct": 4.94,
+   "price": 31300.0,
+   "change": -550.05,
+   "changePct": -1.73,
    "open": 31850.0,
-   "high": 31850.0,
-   "low": 31850.0,
-   "volume": 1580705,
+   "high": 32000.0,
+   "low": 30450.0,
+   "volume": 1717090.0,
    "high52": 64500.0,
    "low52": 28300.0,
-   "ma5": 31330.0,
-   "ma20": 31075.0,
-   "ma60": 31575.833,
-   "rsi14": 53.3,
-   "volatility": 47.8,
-   "volRatio": 1.22,
-   "avgVol20": 1291462.0,
-   "drawdown": -50.62,
-   "ret30": -1.85,
-   "ret90": -7.68,
+   "ma5": 31340.0,
+   "ma20": 31055.0,
+   "ma60": 31539.167,
+   "rsi14": 50.4,
+   "volatility": 47.5,
+   "volRatio": 1.42,
+   "avgVol20": 1294600.0,
+   "drawdown": -51.47,
+   "ret30": -3.54,
+   "ret90": -6.57,
    "high30": 32750.0,
    "low30": 28300.0,
    "spark": [
-    29700.0,
     28800.0,
     29100.0,
     32200.0,
@@ -1501,10 +1500,10 @@
     31200.0,
     32000.0,
     30350.0,
-    31850.0
+    31850.0,
+    31300.0
    ],
    "spark60": [
-    34500.0,
     33500.0,
     33500.0,
     33550.0,
@@ -1564,26 +1563,27 @@
     31200.0,
     32000.0,
     30350.0,
-    31850.0
+    31850.0,
+    31300.0
    ],
-   "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:21+09:00",
+   "asOf": "2026-12-15",
+   "updatedAt": "2026-12-15T19:59:45+09:00",
    "verdict": {
-    "label": "관망",
-    "code": "hold",
-    "score": 48.1,
-    "confidence": 47,
+    "label": "주의",
+    "code": "caution",
+    "score": 40.4,
+    "confidence": 54,
     "risk": "높음",
-    "summary": "30일 -1.8% · 20일선 위 · RSI 53 — 방향이 아직 한쪽으로 기울지 않음",
+    "summary": "30일 -3.5% · 20일선 위 · RSI 50 — 약세 신호가 우세, 추격 매수는 신중",
     "bulls": [
-     "가격이 20일선 위 (+2.5%)",
-     "RSI 53 — 과열 없는 흐름"
+     "가격이 20일선 위 (+0.8%)",
+     "RSI 50 — 과열 없는 흐름"
     ],
     "bears": [
-     "최근 30일 -1.8%",
-     "PER 37.0배 — 높은 밸류에이션",
-     "변동성 48% — 가격 흔들림 큼",
-     "52주 고점 대비 -50.6%"
+     "최근 30일 -3.5%",
+     "PER 36.7배 — 높은 밸류에이션",
+     "변동성 47% — 가격 흔들림 큼",
+     "52주 고점 대비 -51.5%"
     ]
    },
    "agents": [
@@ -1592,31 +1592,31 @@
      "name": "가치 투자자",
      "role": "ai-hedge-fund · Buffett/Graham",
      "score": 33,
-     "note": "PER 37.0배 · PBR 1.19배 · 배당 0.24% — 고평가 구간",
+     "note": "PER 36.7배 · PBR 1.18배 · 배당 0.24% — 고평가 구간",
      "signal": "매도"
     },
     {
      "key": "momentum",
      "name": "성장·모멘텀",
      "role": "ai-hedge-fund · Lynch/Druckenmiller",
-     "score": 46,
-     "note": "30일 -1.8% · 90일 -7.7% · 60일선 위 — 완만",
-     "signal": "중립"
+     "score": 33,
+     "note": "30일 -3.5% · 90일 -6.6% · 60일선 아래 — 약함",
+     "signal": "매도"
     },
     {
      "key": "trend",
      "name": "기술적 추세",
      "role": "daily_stock_analysis · MA/RSI",
-     "score": 73,
-     "note": "혼조 · RSI 53 — 추세 우위",
-     "signal": "매수"
+     "score": 57,
+     "note": "혼조 · RSI 50 — 추세 중립",
+     "signal": "중립"
     },
     {
      "key": "risk",
      "name": "리스크 관리",
      "role": "ai-hedge-fund · Risk Manager",
      "score": 28,
-     "note": "변동성 48% · 고점 대비 -50.6% — 변동 큼",
+     "note": "변동성 47% · 고점 대비 -51.5% — 변동 큼",
      "signal": "매도"
     },
     {
@@ -1632,61 +1632,62 @@
     "source": "네이버 금융",
     "currency": "KRW",
     "name": "카카오",
-    "per": 37.03,
-    "pbr": 1.19,
+    "per": 36.69,
+    "pbr": 1.18,
     "eps": 860.0,
     "divYield": 0.24,
     "high52": 64500.0,
     "low52": 28300.0,
-    "marketCap": 14109600000000.0,
-    "marketCapText": "14조 1,096억",
+    "marketCap": 13976700000000.0,
+    "marketCapText": "13조 9,767억",
     "foreignRate": "28.76%",
     "open": 31850.0,
-    "high": 31850.0,
-    "low": 31850.0,
-    "valueText": "-",
-    "marketStatus": "PREOPEN"
+    "high": 32000.0,
+    "low": 30450.0,
+    "volume": 1717090.0,
+    "valueText": "534억",
+    "marketStatus": "OPEN"
    },
    "news": [
     {
-     "title": "구글도 韓 'AI비서' 시장 참전…무료 에이전트 서비스 개시[글로벌AI브...",
-     "publisher": "파이낸셜뉴스",
-     "time": "2026-12-15T08:20:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/014/0005619185"
+     "title": "카카오·토스뱅크 편하긴 한데…국회서 나온 파격 제안",
+     "publisher": "한국경제TV",
+     "time": "2026-12-15T19:50:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/215/0001276333"
     },
     {
-     "title": "카카오벤처스·베이스벤처스, 국제물류 AI 스타트업 '올리브랩스'에 ...",
-     "publisher": "아시아경제",
-     "time": "2026-12-15T08:17:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/277/0005856295"
-    },
-    {
-     "title": "[키워드 NOW] 모두의 AI",
-     "publisher": "TV조선",
-     "time": "2026-12-15T08:07:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/448/0000657411"
-    },
-    {
-     "title": "전화·예약·민원까지 '척척'…국민 비서 '모두의 AI' 오늘 출시",
-     "publisher": "MBN",
-     "time": "2026-12-15T07:42:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/057/0001982689"
-    },
-    {
-     "title": "비서 앱 '모두의 AI' 출시…기차표·식당 예약까지",
-     "publisher": "SBS",
-     "time": "2026-12-15T07:35:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/055/0001410565"
-    },
-    {
-     "title": "오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결",
+     "title": "요즘 난리 난 ‘피클 AI’…정부까지 뛰어든 ‘AI 비서’ 전쟁, 뭘 써...",
      "publisher": "SBS Biz",
-     "time": "2026-12-15T06:59:00+09:00",
-     "url": "https://n.news.naver.com/mnews/article/374/0000549348"
+     "time": "2026-12-15T19:48:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/374/0000549555"
+    },
+    {
+     "title": "돌발 상황 읽는 자율주행 AI…카카오모빌리티, 글로벌 대회 1위",
+     "publisher": "디지털데일리",
+     "time": "2026-12-15T19:48:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/138/0002252228"
+    },
+    {
+     "title": "네이버 AI 에이전트 '버드' 내일 출격…피클·메타·오픈AI와 정면대결",
+     "publisher": "전자신문",
+     "time": "2026-12-15T19:28:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/030/0003497344"
+    },
+    {
+     "title": "SK's new AI assistant declines to discuss chairman's divorce on launch ...",
+     "publisher": "코리아중앙데일리",
+     "time": "2026-12-15T19:11:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/640/0000098241"
+    },
+    {
+     "title": "‘모두의 AI’ 오늘 출시…일부 서비스 한때 차질",
+     "publisher": "KBS",
+     "time": "2026-12-15T19:07:00+09:00",
+     "url": "https://n.news.naver.com/mnews/article/056/0012313719"
     }
    ],
    "range": {
-    "support": 31075.0,
+    "support": 31055.0,
     "resistance": 32750.0,
     "stop": 27734.0
    },
@@ -1719,10 +1720,10 @@
    "price": 123.62,
    "change": -3.91,
    "changePct": -3.07,
-   "open": 127.245,
+   "open": 127.31,
    "high": 129.67,
    "low": 123.54,
-   "volume": 210064434,
+   "volume": 211739500,
    "high52": 243.37,
    "low52": 123.54,
    "ma5": 126.632,
@@ -1730,8 +1731,8 @@
    "ma60": 188.474,
    "rsi14": 31.1,
    "volatility": 130.3,
-   "volRatio": 0.61,
-   "avgVol20": 342295895.0,
+   "volRatio": 0.62,
+   "avgVol20": 342346035.0,
    "drawdown": -49.2,
    "ret30": -20.83,
    "ret90": -42.21,
@@ -1834,12 +1835,12 @@
     123.62
    ],
    "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:21+09:00",
+   "updatedAt": "2026-12-15T19:59:44+09:00",
    "verdict": {
     "label": "매도",
     "code": "sell",
-    "score": 25.2,
-    "confidence": 66,
+    "score": 26.1,
+    "confidence": 65,
     "risk": "높음",
     "summary": "30일 -20.8% · 20일선 아래 · RSI 31 — 추세 훼손, 리스크 관리가 우선",
     "bulls": [
@@ -1889,48 +1890,48 @@
      "key": "news",
      "name": "뉴스 심리",
      "role": "last30days · 최근 30일 헤드라인",
-     "score": 41,
-     "note": "최근 6건 중 호재 1 · 악재 2 — 경계",
+     "score": 50,
+     "note": "최근 6건 중 호재 0 · 악재 0 — 중립",
      "signal": "중립"
     }
    ],
    "fundamentals": {},
    "news": [
     {
-     "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-     "publisher": "Investor's Business Daily",
-     "time": "2026-12-15T08:08:58+09:00",
-     "url": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html"
+     "title": "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus",
+     "publisher": "Stocktwits",
+     "time": "2026-12-15T19:48:40+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-ppi-104840260.html"
     },
     {
-     "title": "Uzbekistan lines up $33bn of US deals on G20 debut in Miami",
-     "publisher": "IntelliNews",
-     "time": "2026-12-15T08:06:24+09:00",
-     "url": "https://finance.yahoo.com/economy/policy/articles/uzbekistan-lines-33bn-us-deals-230624238.html"
+     "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+     "publisher": "Bloomberg",
+     "time": "2026-12-15T19:44:47+09:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
     },
     {
-     "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
-     "publisher": "Motley Fool",
-     "time": "2026-12-15T08:04:02+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/buried-jensen-huangs-testimony-nvidia-230402887.html"
+     "title": "Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler",
+     "publisher": "Bloomberg",
+     "time": "2026-12-15T19:35:12+09:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-executive-firm-client-alleged-063600520.html"
     },
     {
-     "title": "Oracle’s Closely Watched ‘RPO’ Figure Drops",
-     "publisher": "The Wall Street Journal",
-     "time": "2026-12-15T08:01:43+09:00",
-     "url": "https://finance.yahoo.com/m/026c652f-f981-3cee-a2b2-fcd93ced6de5/oracle%E2%80%99s-closely-watched.html"
+     "title": "Your losing stocks could knock up to $3,000 off your taxable income — but only if you act before Dec. 31",
+     "publisher": "Moneywise",
+     "time": "2026-12-15T19:30:00+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/losing-stocks-could-knock-3-103000311.html"
     },
     {
-     "title": "AI cloud firm Nscale weighed Ionic Digital merger before talks collapsed - Reuters",
-     "publisher": "Investing.com",
-     "time": "2026-12-15T07:47:01+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ai-cloud-firm-nscale-weighed-224701189.html"
+     "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+     "publisher": "Yahoo Finance",
+     "time": "2026-12-15T19:27:04+09:00",
+     "url": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html"
     },
     {
-     "title": "Why Netflix Stock Got Rocked Today",
-     "publisher": "Motley Fool",
-     "time": "2026-12-15T07:44:44+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-netflix-stock-got-rocked-224444286.html"
+     "title": "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington",
+     "publisher": "TIKR",
+     "time": "2026-12-15T19:25:42+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/smuggled-blackwells-irrelevant-amount-compute-102542150.html"
     }
    ],
    "range": {
@@ -1967,10 +1968,10 @@
    "price": 332.67,
    "change": -5.981,
    "changePct": -1.77,
-   "open": 339.725,
+   "open": 339.73,
    "high": 340.46,
    "low": 331.28,
-   "volume": 46435656,
+   "volume": 46720200,
    "high52": 360.83,
    "low52": 243.42,
    "ma5": 339.538,
@@ -1978,8 +1979,8 @@
    "ma60": 344.146,
    "rsi14": 36.3,
    "volatility": 18.9,
-   "volRatio": 1.1,
-   "avgVol20": 42059605.0,
+   "volRatio": 1.11,
+   "avgVol20": 42060900.0,
    "drawdown": -7.8,
    "ret30": -5.7,
    "ret90": 0.08,
@@ -2082,7 +2083,7 @@
     332.67
    ],
    "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:22+09:00",
+   "updatedAt": "2026-12-15T19:59:44+09:00",
    "verdict": {
     "label": "관망",
     "code": "hold",
@@ -2143,6 +2144,30 @@
    "fundamentals": {},
    "news": [
     {
+     "title": "Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027?",
+     "publisher": "Motley Fool",
+     "time": "2026-12-15T19:20:02+09:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/apple-vs-intel-ai-stocks-102002604.html"
+    },
+    {
+     "title": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
+     "publisher": "24/7 Wall St.",
+     "time": "2026-12-15T18:24:40+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bill-gates-microsoft-invested-150-092440788.html"
+    },
+    {
+     "title": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+     "publisher": "Stocktwits",
+     "time": "2026-12-15T15:45:01+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-wife-could-own-064501160.html"
+    },
+    {
+     "title": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+     "publisher": "24/7 Wall St.",
+     "time": "2026-12-15T10:33:31+09:00",
+     "url": "https://finance.yahoo.com/markets/options/articles/500-000-put-qyld-2014-013331775.html"
+    },
+    {
      "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
      "publisher": "Stocktwits",
      "time": "2026-12-15T07:44:53+09:00",
@@ -2153,30 +2178,6 @@
      "publisher": "Kiplinger",
      "time": "2026-12-15T06:09:24+09:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/dows-rebound-fails-jpmorgan-goldman-210924916.html"
-    },
-    {
-     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-     "publisher": "MT Newswires",
-     "time": "2026-12-15T05:54:56+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205456517.html"
-    },
-    {
-     "title": "Sector Update: Tech",
-     "publisher": "MT Newswires",
-     "time": "2026-12-15T05:29:37+09:00",
-     "url": "https://finance.yahoo.com/technology/articles/sector-tech-202937086.html"
-    },
-    {
-     "title": "Apple Reportedly Delays Release of AI Listening Features on Apple Watch",
-     "publisher": "MT Newswires",
-     "time": "2026-12-15T04:53:59+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/apple-reportedly-delays-release-ai-195359986.html"
-    },
-    {
-     "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-     "publisher": "Bloomberg",
-     "time": "2026-12-15T03:56:09+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html"
     }
    ],
    "range": {
@@ -2213,10 +2214,10 @@
    "price": 362.57,
    "change": 13.401,
    "changePct": 3.84,
-   "open": 357.21,
-   "high": 370.55,
+   "open": 357.1,
+   "high": 370.58,
    "low": 349.03,
-   "volume": 42531914,
+   "volume": 44043600,
    "high52": 498.83,
    "low52": 297.38,
    "ma5": 354.24,
@@ -2224,8 +2225,8 @@
    "ma60": 379.248,
    "rsi14": 44.0,
    "volatility": 69.5,
-   "volRatio": 1.21,
-   "avgVol20": 35189120.0,
+   "volRatio": 1.25,
+   "avgVol20": 35193315.0,
    "drawdown": -27.32,
    "ret30": -4.52,
    "ret90": 1.25,
@@ -2328,12 +2329,12 @@
     362.57
    ],
    "asOf": "2026-12-14",
-   "updatedAt": "2026-12-15T08:27:22+09:00",
+   "updatedAt": "2026-12-15T19:59:44+09:00",
    "verdict": {
     "label": "주의",
     "code": "caution",
-    "score": 35.8,
-    "confidence": 59,
+    "score": 36.7,
+    "confidence": 57,
     "risk": "높음",
     "summary": "30일 -4.5% · 20일선 아래 · RSI 44 — 약세 신호가 우세, 추격 매수는 신중",
     "bulls": [
@@ -2383,48 +2384,48 @@
      "key": "news",
      "name": "뉴스 심리",
      "role": "last30days · 최근 30일 헤드라인",
-     "score": 41,
-     "note": "최근 6건 중 호재 1 · 악재 2 — 경계",
+     "score": 50,
+     "note": "최근 6건 중 호재 0 · 악재 0 — 중립",
      "signal": "중립"
     }
    ],
    "fundamentals": {},
    "news": [
     {
-     "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-     "publisher": "Investor's Business Daily",
-     "time": "2026-12-15T08:08:58+09:00",
-     "url": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html"
+     "title": "Tesla's assisted driving system wins EU-wide approval",
+     "publisher": "Reuters",
+     "time": "2026-12-15T19:52:43+09:00",
+     "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html"
     },
     {
-     "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-     "publisher": "Stocktwits",
-     "time": "2026-12-15T07:44:53+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-us-firms-224453521.html"
+     "title": "Tesla Says EU Countries Approve Assisted Driving; Shares Up Pre-Bell",
+     "publisher": "MT Newswires",
+     "time": "2026-12-15T19:51:48+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-eu-countries-approve-105148281.html"
     },
     {
-     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-     "publisher": "Motley Fool",
-     "time": "2026-12-15T07:14:23+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-221423836.html"
+     "title": "Urban Transit Riders Are “Not Likely CyberCab Customers,” Warns Jim Chanos. Tesla’s Valuation Needs Them Anyway",
+     "publisher": "TIKR",
+     "time": "2026-12-15T18:55:01+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/urban-transit-riders-not-likely-095501140.html"
     },
     {
-     "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
-     "publisher": "Stocktwits",
-     "time": "2026-12-15T06:04:42+09:00",
-     "url": "https://finance.yahoo.com/technology/articles/elon-musk-frames-robotaxi-cheaper-210442664.html"
+     "title": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
+     "publisher": "TIKR",
+     "time": "2026-12-15T15:00:35+09:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html"
     },
     {
-     "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
-     "publisher": "Investor's Business Daily",
-     "time": "2026-12-15T06:02:23+09:00",
-     "url": "https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html"
+     "title": "Elon Musk loves Reality View, but the feature he promised is late",
+     "publisher": "TheStreet",
+     "time": "2026-12-15T13:07:00+09:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-loves-reality-view-040700682.html"
     },
     {
-     "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
-     "publisher": "Investor's Business Daily",
-     "time": "2026-12-15T06:01:58+09:00",
-     "url": "https://finance.yahoo.com/m/ebb3e580-feb6-3f92-88bb-f6abd82eef85/tesla-sets-up-supercharger.html"
+     "title": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
+     "publisher": "Benzinga",
+     "time": "2026-12-15T13:05:04+09:00",
+     "url": "https://finance.yahoo.com/economy/policy/articles/things-review-texas-democrats-reportedly-040504038.html"
     }
    ],
    "range": {
@@ -2455,8 +2456,7 @@
  "summary": {
   "count": 7,
   "buy": 0,
-  "hold": 3,
-  "caution": 4
- },
- "failed": []
+  "hold": 1,
+  "caution": 6
+ }
 }
